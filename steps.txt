@@ -1,0 +1,59 @@
+Starting: Intent { cmp=com.dragony.odakzamanlayici/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.odakzamanlayici/.ui.MainActivity
+TotalTime: 2203
+WaitTime: 2249
+Complete
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.START flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.PAUSE flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.RESET flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+Starting: Intent { cmp=com.dragony.odakzamanlayici/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.odakzamanlayici/.ui.SettingsActivity
+TotalTime: 824
+WaitTime: 835
+Complete
+Starting: Intent { cmp=com.dragony.odakzamanlayici/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.odakzamanlayici/.ui.MainActivity
+TotalTime: 1194
+WaitTime: 1198
+Complete
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.START flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.PAUSE flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.RESET flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+Starting: Intent { cmp=com.dragony.odakzamanlayici/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.odakzamanlayici/.ui.SettingsActivity
+TotalTime: 444
+WaitTime: 450
+Complete
+Starting: Intent { cmp=com.dragony.odakzamanlayici/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.odakzamanlayici/.ui.MainActivity
+TotalTime: 1160
+WaitTime: 1162
+Complete
+Starting: Intent { cmp=com.dragony.odakzamanlayici/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.odakzamanlayici/.ui.MainActivity
+TotalTime: 1221
+WaitTime: 1224
+Complete
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.START flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+Broadcasting: Intent { act=com.dragony.odakzamanlayici.action.SKIP flg=0x400000 cmp=com.dragony.odakzamanlayici/.timer.OdakReceiver }
+Broadcast completed: result=0
+    topResumedActivity=ActivityRecord{a4eb396 u0 com.dragony.odakzamanlayici/.ui.MainActivity t11}
