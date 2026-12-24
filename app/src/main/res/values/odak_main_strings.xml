@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="odak_open_settings">Settings</string>
+    <string name="odak_custom_title">Custom lengths</string>
+    <string name="odak_dnd_title">Silence distractions</string>
+    <string name="odak_dnd_text">Turn on Do Not Disturb while you focus, so other apps stay quiet.</string>
+    <string name="odak_dnd_open">Open</string>
+    <string name="odak_dnd_hide">Hide tip</string>
+    <string name="odak_notif_allow">Allow</string>
+    <string name="odak_round_dots_desc">%1$d of %2$d sessions done in this round</string>
+</resources>

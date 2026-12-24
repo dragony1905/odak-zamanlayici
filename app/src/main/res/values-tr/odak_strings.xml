@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="odak_title">Odak</string>
+    <string name="odak_subtitle">Derin çalışma, her seferinde bir oturum</string>
+    <string name="odak_back">Geri</string>
+    <string name="odak_selected">%1$s, seçili</string>
+
+    <string name="odak_preset_pomodoro">Pomodoro</string>
+    <string name="odak_preset_deep">Derin çalışma</string>
+    <string name="odak_preset_custom">Özel</string>
+    <string name="odak_preset_locked">Hazır ayarı değiştirmek için zamanlayıcıyı sıfırla</string>
+
+    <string name="odak_custom_focus">Odak</string>
+    <string name="odak_custom_break">Kısa mola</string>
+    <string name="odak_custom_long">Uzun mola</string>
+    <string name="odak_custom_rounds">Turdaki oturum</string>
+    <string name="odak_unit_min">dk</string>
+    <string name="odak_unit_x">×</string>
+    <string name="odak_stepper_desc">%1$s: %2$s</string>
+    <string name="odak_stepper_minus">Azalt</string>
+    <string name="odak_stepper_plus">Artır</string>
+
+    <string name="odak_phase_focus">Odak</string>
+    <string name="odak_phase_short">Kısa mola</string>
+    <string name="odak_phase_long">Uzun mola</string>
+
+    <string name="odak_state_ready">Hazır</string>
+    <string name="odak_state_paused">Duraklatıldı</string>
+    <string name="odak_state_until">Bitiş %1$s</string>
+
+    <string name="odak_round_progress">Oturum %1$d / %2$d</string>
+    <string name="odak_round_long_break">%2$d oturumdan sonra %1$d dk uzun mola</string>
+    <string name="odak_round_on_long">Tur tamam. Uzun molanın tadını çıkar</string>
+
+    <string name="odak_task_hint">Ne üzerinde çalışıyorsun?</string>
+    <string name="odak_task_clear">Görevi temizle</string>
+
+    <string name="odak_start">Başlat</string>
+    <string name="odak_pause">Duraklat</string>
+    <string name="odak_resume">Devam et</string>
+    <string name="odak_reset">Sıfırla</string>
+    <string name="odak_skip">Atla</string>
+    <string name="odak_reset_round">Tur sıfırlandı</string>
+
+    <string name="odak_section_today">Bugün</string>
+    <string name="odak_stat_minutes">Odak dk</string>
+    <string name="odak_stat_sessions">Oturum</string>
+    <string name="odak_stat_streak">Gün serisi</string>
+    <string name="odak_section_week">Son 7 gün</string>
+    <string name="odak_week_total">Toplam %1$s</string>
+    <string name="odak_hours_minutes">%1$d sa %2$d dk</string>
+    <string name="odak_minutes_only">%1$d dk</string>
+    <string name="odak_chart_desc">Son 7 günün odak dakikaları: %1$s</string>
+
+    <string name="odak_section_options">Seçenekler</string>
+    <string name="odak_opt_auto">Sonraki aşamayı otomatik başlat</string>
+    <string name="odak_opt_auto_sub">Molalar ve odak oturumları art arda gelir</string>
+    <string name="odak_opt_screen">Ekranı açık tut</string>
+    <string name="odak_opt_screen_sub">Bu ekranda zamanlayıcı çalışırken</string>
+    <string name="odak_on">Açık</string>
+    <string name="odak_off">Kapalı</string>
+
+    <string name="odak_notif_permission">Süre bittiğinde haber verebilmesi için bildirimlere izin ver</string>
+
+    <!-- Bildirimler -->
+    <string name="odak_channel_timer">Odak zamanlayıcısı</string>
+    <string name="odak_channel_timer_desc">Çalışan geri sayım</string>
+    <string name="odak_channel_done">Süre doldu</string>
+    <string name="odak_channel_done_desc">Bir odak oturumu ya da mola bittiğinde</string>
+    <string name="odak_notif_running_focus">Odaklanıyorsun</string>
+    <string name="odak_notif_running_short">Kısa mola</string>
+    <string name="odak_notif_running_long">Uzun mola</string>
+    <string name="odak_notif_with_task">%1$s · %2$s</string>
+    <string name="odak_notif_ends_at">Bitiş %1$s</string>
+    <string name="odak_notif_paused">Duraklatıldı · %1$s kaldı</string>
+    <string name="odak_notif_focus_done">Odak oturumu tamamlandı</string>
+    <string name="odak_notif_break_done">Mola bitti</string>
+    <string name="odak_notif_next_break">Harika iş. %1$d dk mola zamanı.</string>
+    <string name="odak_notif_next_long">Tur bitti. %1$d dk uzun mola zamanı.</string>
+    <string name="odak_notif_next_focus">%1$d dk\'lık yeni odak oturumuna hazır mısın?</string>
+    <string name="odak_notif_started_break">%1$d dk\'lık molan başladı.</string>
+    <string name="odak_notif_started_focus">%1$d dk\'lık yeni odak oturumun başladı.</string>
+    <string name="odak_notif_start_break">Molayı başlat</string>
+    <string name="odak_notif_start_focus">Odağı başlat</string>
+</resources>

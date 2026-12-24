@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="odak_open_settings">Ayarlar</string>
+    <string name="odak_custom_title">Özel süreler</string>
+    <string name="odak_dnd_title">Dikkatini dağıtanları sustur</string>
+    <string name="odak_dnd_text">Odaklanırken Rahatsız Etmeyin modunu aç, diğer uygulamalar sessiz kalsın.</string>
+    <string name="odak_dnd_open">Aç</string>
+    <string name="odak_dnd_hide">İpucunu gizle</string>
+    <string name="odak_notif_allow">İzin ver</string>
+    <string name="odak_round_dots_desc">Bu turda %2$d oturumdan %1$d tanesi bitti</string>
+</resources>

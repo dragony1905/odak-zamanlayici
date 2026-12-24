@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity) -->
+<resources>
+    <string name="odak_set_title">Ayarlar</string>
+
+    <string name="odak_set_section_appearance">Görünüm</string>
+    <string name="odak_set_theme_system">Sistem</string>
+    <string name="odak_set_theme_light">Açık</string>
+    <string name="odak_set_theme_dark">Koyu</string>
+    <string name="odak_set_theme_black">Düz siyah</string>
+    <string name="odak_set_theme_white">Düz beyaz</string>
+    <string name="odak_set_accent">Renk</string>
+    <string name="odak_set_accent_ocean">Okyanus</string>
+    <string name="odak_set_accent_teal">Turkuaz</string>
+    <string name="odak_set_accent_lavender">Lavanta</string>
+    <string name="odak_set_accent_rose">Gül</string>
+    <string name="odak_set_accent_sunset">Gün batımı</string>
+
+    <string name="odak_set_section_timer">Zamanlayıcı</string>
+
+    <string name="odak_set_section_focus">Rahatsız Etmeyin</string>
+    <string name="odak_set_dnd">Rahatsız Etmeyin</string>
+    <string name="odak_set_dnd_sub">Odaklanırken açarsan diğer uygulamalar sessize alınır</string>
+    <string name="odak_set_dnd_tip">İpucunu zamanlayıcı ekranında göster</string>
+    <string name="odak_set_dnd_tip_sub">Rahatsız Etmeyin\'i açman için küçük bir hatırlatma</string>
+
+    <string name="odak_set_section_notifications">Bildirimler</string>
+    <string name="odak_set_notifications">Bildirim ayarları</string>
+    <string name="odak_set_notifications_sub">Ses, titreşim ve kilit ekranı</string>
+
+    <string name="odak_set_section_language">Dil</string>
+    <string name="odak_set_lang_system">Sistem</string>
+
+    <string name="odak_set_section_data">Veriler</string>
+    <string name="odak_set_reset">İstatistikleri sıfırla</string>
+    <string name="odak_set_data_local">Tüm veriler sadece bu telefonda kalır.</string>
+    <string name="odak_set_reset_title">İstatistikler sıfırlansın mı?</string>
+    <string name="odak_set_reset_message">Tüm odak dakikaların, oturumların ve serin silinecek. Bu işlem geri alınamaz.</string>
+    <string name="odak_set_cancel">Vazgeç</string>
+    <string name="odak_set_delete">Sil</string>
+    <string name="odak_set_reset_done">İstatistikler sıfırlandı</string>
+
+    <string name="odak_set_section_about">Hakkında</string>
+    <string name="odak_set_version">Sürüm</string>
+    <string name="odak_set_source">GitHub\'da kaynak kod</string>
+    <string name="odak_set_source_sub">Ücretsiz ve açık kaynak</string>
+    <string name="odak_set_open_failed">Bu ekran açılamadı</string>
+</resources>

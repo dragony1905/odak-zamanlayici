@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="odak_title">Focus</string>
+    <string name="odak_subtitle">Deep work, one session at a time</string>
+    <string name="odak_back">Back</string>
+    <string name="odak_selected">%1$s, selected</string>
+
+    <string name="odak_preset_pomodoro">Pomodoro</string>
+    <string name="odak_preset_deep">Deep work</string>
+    <string name="odak_preset_custom">Custom</string>
+    <string name="odak_preset_locked">Reset the timer to change the preset</string>
+
+    <string name="odak_custom_focus">Focus</string>
+    <string name="odak_custom_break">Short break</string>
+    <string name="odak_custom_long">Long break</string>
+    <string name="odak_custom_rounds">Sessions per round</string>
+    <string name="odak_unit_min">min</string>
+    <string name="odak_unit_x">×</string>
+    <string name="odak_stepper_desc">%1$s: %2$s</string>
+    <string name="odak_stepper_minus">Decrease</string>
+    <string name="odak_stepper_plus">Increase</string>
+
+    <string name="odak_phase_focus">Focus</string>
+    <string name="odak_phase_short">Short break</string>
+    <string name="odak_phase_long">Long break</string>
+
+    <string name="odak_state_ready">Ready</string>
+    <string name="odak_state_paused">Paused</string>
+    <string name="odak_state_until">Until %1$s</string>
+
+    <string name="odak_round_progress">Session %1$d of %2$d</string>
+    <string name="odak_round_long_break">Long break: %1$d min after %2$d sessions</string>
+    <string name="odak_round_on_long">Round complete. Enjoy the long break</string>
+
+    <string name="odak_task_hint">What are you working on?</string>
+    <string name="odak_task_clear">Clear task</string>
+
+    <string name="odak_start">Start</string>
+    <string name="odak_pause">Pause</string>
+    <string name="odak_resume">Resume</string>
+    <string name="odak_reset">Reset</string>
+    <string name="odak_skip">Skip</string>
+    <string name="odak_reset_round">Round reset</string>
+
+    <string name="odak_section_today">Today</string>
+    <string name="odak_stat_minutes">Focus min</string>
+    <string name="odak_stat_sessions">Sessions</string>
+    <string name="odak_stat_streak">Day streak</string>
+    <string name="odak_section_week">Last 7 days</string>
+    <string name="odak_week_total">%1$s total</string>
+    <string name="odak_hours_minutes">%1$d h %2$d min</string>
+    <string name="odak_minutes_only">%1$d min</string>
+    <string name="odak_chart_desc">Focus minutes for the last 7 days: %1$s</string>
+
+    <string name="odak_section_options">Options</string>
+    <string name="odak_opt_auto">Start next phase automatically</string>
+    <string name="odak_opt_auto_sub">Breaks and focus sessions follow each other</string>
+    <string name="odak_opt_screen">Keep screen on</string>
+    <string name="odak_opt_screen_sub">While the timer runs on this screen</string>
+    <string name="odak_on">On</string>
+    <string name="odak_off">Off</string>
+
+    <string name="odak_notif_permission">Allow notifications so Focus can tell you when time is up</string>
+
+    <!-- Notifications -->
+    <string name="odak_channel_timer">Focus timer</string>
+    <string name="odak_channel_timer_desc">The running countdown</string>
+    <string name="odak_channel_done">Time is up</string>
+    <string name="odak_channel_done_desc">When a focus session or a break ends</string>
+    <string name="odak_notif_running_focus">Focusing</string>
+    <string name="odak_notif_running_short">Short break</string>
+    <string name="odak_notif_running_long">Long break</string>
+    <string name="odak_notif_with_task">%1$s · %2$s</string>
+    <string name="odak_notif_ends_at">Ends at %1$s</string>
+    <string name="odak_notif_paused">Paused · %1$s left</string>
+    <string name="odak_notif_focus_done">Focus session complete</string>
+    <string name="odak_notif_break_done">Break is over</string>
+    <string name="odak_notif_next_break">Nice work. Time for a %1$d min break.</string>
+    <string name="odak_notif_next_long">Round done. Time for a %1$d min long break.</string>
+    <string name="odak_notif_next_focus">Ready for the next %1$d min focus session?</string>
+    <string name="odak_notif_started_break">Your %1$d min break has started.</string>
+    <string name="odak_notif_started_focus">Your next %1$d min focus session has started.</string>
+    <string name="odak_notif_start_break">Start break</string>
+    <string name="odak_notif_start_focus">Start focus</string>
+</resources>
