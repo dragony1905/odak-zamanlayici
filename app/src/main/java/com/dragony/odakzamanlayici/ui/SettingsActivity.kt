@@ -459,10 +459,15 @@ class SettingsActivity : OdakBaseActivity() {
             card.addView(line)
         }
         val row = layoutInflater.inflate(R.layout.odak_item_setting_row, card, false)
-        row.findViewById<View>(R.id.odak_set_row_tile).background = OdakGlass.iconTile(this, tint, 9f)
+        // iOS Settings look: a solid colored tile with a white glyph, readable in every theme
+        row.findViewById<View>(R.id.odak_set_row_tile).background =
+            android.graphics.drawable.GradientDrawable().apply {
+                cornerRadius = odakDpf(9f)
+                setColor(tint)
+            }
         row.findViewById<ImageView>(R.id.odak_set_row_icon).apply {
             setImageResource(icon)
-            imageTintList = ColorStateList.valueOf(tint)
+            imageTintList = ColorStateList.valueOf(Color.WHITE)
         }
         row.findViewById<TextView>(R.id.odak_set_row_title).setText(title)
         if (subtitle != 0) {

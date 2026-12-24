@@ -43,9 +43,9 @@
     <string name="odak_reset_round">Tur sıfırlandı</string>
 
     <string name="odak_section_today">Bugün</string>
-    <string name="odak_stat_minutes">Odak dk</string>
+    <string name="odak_stat_minutes">Dakika</string>
     <string name="odak_stat_sessions">Oturum</string>
-    <string name="odak_stat_streak">Gün serisi</string>
+    <string name="odak_stat_streak">Seri</string>
     <string name="odak_section_week">Son 7 gün</string>
     <string name="odak_week_total">Toplam %1$s</string>
     <string name="odak_hours_minutes">%1$d sa %2$d dk</string>

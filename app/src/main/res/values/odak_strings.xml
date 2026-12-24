@@ -43,9 +43,9 @@
     <string name="odak_reset_round">Round reset</string>
 
     <string name="odak_section_today">Today</string>
-    <string name="odak_stat_minutes">Focus min</string>
+    <string name="odak_stat_minutes">Minutes</string>
     <string name="odak_stat_sessions">Sessions</string>
-    <string name="odak_stat_streak">Day streak</string>
+    <string name="odak_stat_streak">Streak</string>
     <string name="odak_section_week">Last 7 days</string>
     <string name="odak_week_total">%1$s total</string>
     <string name="odak_hours_minutes">%1$d h %2$d min</string>
