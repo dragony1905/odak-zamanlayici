@@ -15,14 +15,19 @@ for mode in no yes; do
   shot main-$mode 6
   adb shell am broadcast -n $R -a com.dragony.odakzamanlayici.action.START >> $OUT/steps.txt 2>&1
   shot running-$mode 8
-  adb shell input swipe 500 1800 500 500 400; shot stats-$mode 3
+  adb shell input swipe 160 560 160 80 300; shot stats-$mode 3; adb shell input swipe 160 560 160 80 300; shot stats2-$mode 3
   adb shell am broadcast -n $R -a com.dragony.odakzamanlayici.action.PAUSE >> $OUT/steps.txt 2>&1
   adb shell am broadcast -n $R -a com.dragony.odakzamanlayici.action.RESET >> $OUT/steps.txt 2>&1
   adb shell am start -W -n $P/.ui.SettingsActivity >> $OUT/steps.txt 2>&1
   shot settings-$mode 5
-  adb shell input swipe 500 1800 500 400 400; shot settings2-$mode 3
+  adb shell input swipe 160 560 160 80 300; shot settings2-$mode 3; adb shell input swipe 160 560 160 80 300; shot settings3-$mode 3
   adb shell am force-stop $P; sleep 2
 done
+# Custom preset (third segment) in dark mode
+adb shell am start -W -n $P/.ui.MainActivity >> $OUT/steps.txt 2>&1; sleep 4
+adb shell input tap 251 129; shot custom 3
+adb shell input tap 68 129; sleep 1
+adb shell am force-stop $P; sleep 1
 # Notification shade with the running countdown
 adb shell am start -W -n $P/.ui.MainActivity >> $OUT/steps.txt 2>&1; sleep 4
 adb shell am broadcast -n $R -a com.dragony.odakzamanlayici.action.START >> $OUT/steps.txt 2>&1

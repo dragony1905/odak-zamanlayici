@@ -168,7 +168,8 @@ class OdakRingView @JvmOverloads constructor(
         val timeY = cy - (timePaint.descent() + timePaint.ascent()) / 2f
         canvas.drawText(timeText, cx, timeY, timePaint)
         if (topText.isNotEmpty()) {
-            canvas.drawText(topText.uppercase(), cx, timeY + timePaint.ascent() * 0.62f - topPaint.descent(), topPaint)
+            // Digits are about 0.73 of the text size tall: the label sits a little above them
+            canvas.drawText(topText.uppercase(), cx, timeY - timePaint.textSize * 0.73f - context.odakDpf(12f), topPaint)
         }
         if (bottomText.isNotEmpty()) {
             canvas.drawText(bottomText, cx, timeY + timePaint.descent() + bottomPaint.textSize * 1.4f, bottomPaint)
